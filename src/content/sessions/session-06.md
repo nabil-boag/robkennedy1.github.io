@@ -1,5 +1,5 @@
 ---
-title: "Do Not Open the Sarcophagi"
+title: "Bon Voyage!"
 sessionNumber: 6
 date: 2026-12-11
 chapter: "Chapter 3 — The Long Road to Gracklstugh"
