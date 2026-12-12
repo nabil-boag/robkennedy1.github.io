@@ -4,6 +4,7 @@ kind: pc
 race: "Tiefling"
 role: "Bard"
 status: dead
+image: /images/players/todger.png
 order: 7
 ---
 
