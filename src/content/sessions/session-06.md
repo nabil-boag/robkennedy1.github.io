@@ -4,6 +4,7 @@ sessionNumber: 6
 date: 2026-12-11
 chapter: "Chapter 3 — The Long Road to Gracklstugh"
 blurb: "A tomb of floating cities, a voice that will not say where it is, and a lake of stone trees. Four of the party do not come back."
+heroImage: /images/sessions/adventurers-afloat.png
 ---
 
 **Jebediah** and **Kit** sit this one out. **Ilyrion**, **Joy**, **Rhys** and **Thibaud** go through the bronze door with **Fergus**, **Hemeth**, **Stool** and **Sarith** — and by the end of the session, three of the four are dead, along with the brand-new character who replaced the first.
