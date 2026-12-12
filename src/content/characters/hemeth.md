@@ -15,4 +15,6 @@ Two of the party leaned on him about his story. He is telling the truth about th
 
 He says Sloobludop was not even the first time someone tried to sacrifice him: the drow once tried to give him to their spider goddess.
 
-He is far more dangerous than he looks. Fighting the nothics and grells in Dhurgrimm, he grew to giant size — a duergar talent — and put his war pick straight through a grell's brain, then hacked the last nothic to pieces. It was also Hemeth who recognised the faerzress, and warned that lately people have been bursting into flames in it.
+He is far more dangerous than he looks. Fighting the nothics and grells in Dhurgrimm, he grew to giant size — a duergar talent — and put his war pick straight through a grell's brain, then hacked the last nothic to pieces. On the Darklake, when a mummy had killed four of the party in a single fight, Hemeth enlarged himself again and put his war pick into it.
+
+It was also Hemeth who recognised the faerzress, and warned that lately people have been bursting into flames in it.
